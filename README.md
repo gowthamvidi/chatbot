@@ -1,23 +1,16 @@
 
-Simple Q&A Chatbot with Python
+Simple Q&A Chatbot using Django and ChatterBot
 
-This project demonstrates a very basic chatbot that responds to user questions
-using a simple dictionary-based knowledge base.
+Steps to run:
 
-Files:
-- chatbot.py : main chatbot program
-- requirements.txt : project dependencies
+1. Install requirements
+pip install -r requirements.txt
 
-How to run:
+2. Run migrations
+python manage.py migrate
 
-1. Install Python 3
-2. Open terminal
-3. Navigate to the project folder
-4. Run:
+3. Run server
+python manage.py runserver
 
-python chatbot.py
-
-Example:
-
-You: hello
-Bot: Hi there!
+4. Start terminal client
+python client.py
